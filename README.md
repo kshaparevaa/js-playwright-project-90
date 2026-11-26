@@ -1,16 +1,27 @@
-# React + Vite
+# Тестирование Канбан-доски (JS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+![hexlet-check](https://github.com)
 
-Currently, two official plugins are available:
+Учебный проект Хекслета: [Автоматизированное тестирование на JavaScript (Playwright)](https://hexlet.io).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Описание
+Набор E2E-тестов для менеджера задач (канбан-доски) с использованием паттерна **Page Object Model** и кастомных фикстур Playwright. Покрыты сценарии аутентификации, управления пользователями, статусами, метками и задачами (включая фильтрацию и перемещение карточек между колонками).
 
-## React Compiler
+## Стек
+- JavaScript (ES Modules)
+- Playwright
+- Oxlint
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Установка и запуск
+```bash
+git clone https://github.com
+cd js-playwright-project-90
+npm ci
+npx playwright install
+```
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Запуск линтера и тестов:
+```bash
+npm run lint
+npx playwright test
+```
